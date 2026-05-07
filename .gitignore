@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+Vene/
+venv/
+env/
+
+# 日志和数据
+logs/
+conversationLogs/
+*.db
+
+# IDE
+.idea/
+.vscode/
+
+# 敏感信息（重要！）
+.env
+.env.local
+
+# 测试文件
+test_*.py
