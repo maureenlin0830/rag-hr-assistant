@@ -1,0 +1,14 @@
+Vene/
+venv/
+env/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.env
+conversationLogs/
+*.db
+.idea/
+.vscode/
+logs/
+*.log
